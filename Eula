@@ -1,0 +1,184 @@
+END USER LICENSE AGREEMENT (EULA)
+
+DepthStudio
+AI Bas-Relief & Depth Map Software for Rhino
+
+Version 1.0
+Last Updated: May 9, 2026
+
+© 2026 David Cordini. All Rights Reserved.
+
+------------------------------------------------------------
+1. ACCEPTANCE OF TERMS
+------------------------------------------------------------
+
+By installing, copying, accessing, downloading, or using
+DepthStudio ("Software"), you agree to be bound by the
+terms of this End User License Agreement ("Agreement").
+
+If you do not agree to these terms, do not install or use
+the Software.
+
+------------------------------------------------------------
+2. LICENSE GRANT
+------------------------------------------------------------
+
+The Author grants the user a limited, personal,
+non-exclusive, non-transferable, revocable license to use
+the Software solely for lawful purposes.
+
+The Software is licensed, not sold.
+
+------------------------------------------------------------
+3. INTELLECTUAL PROPERTY
+------------------------------------------------------------
+
+The Software and all associated components are protected
+by copyright and intellectual property laws.
+
+This includes, but is not limited to:
+
+- source code
+- compiled binaries
+- algorithms
+- workflows
+- AI pipelines
+- depth generation systems
+- anti-banding systems
+- bas-relief generation methods
+- shaders
+- assets
+- UI/UX design
+- internal logic
+- documentation
+- icons
+- branding
+
+All rights remain the exclusive property of
+David Cordini.
+
+------------------------------------------------------------
+4. RESTRICTIONS
+------------------------------------------------------------
+
+The user may NOT:
+
+- reverse engineer the Software
+- decompile or disassemble binaries
+- extract or reproduce algorithms
+- modify internal workflows
+- redistribute the Software
+- resell the Software
+- remove copyright notices
+- create derivative competing software
+- reproduce the Software’s workflow or UI
+- use the Software to train competing AI systems
+
+Unauthorized reproduction or commercial imitation of the
+Software’s unique bas-relief and depth-generation workflow
+is strictly prohibited.
+
+------------------------------------------------------------
+5. GENERATED CONTENT
+------------------------------------------------------------
+
+Depth maps, renders, meshes, and generated outputs created
+by the user belong to the user.
+
+However, ownership of the underlying generation technology,
+algorithms, and workflows remains exclusively with the
+Author.
+
+------------------------------------------------------------
+6. AI MODELS AND ONLINE COMPONENTS
+------------------------------------------------------------
+
+The Software may download or access:
+
+- AI models
+- online assets
+- updates
+- processing libraries
+- shaders
+- remote services
+
+These components remain property of their respective owners
+and/or the Author.
+
+The Author reserves the right to modify or discontinue
+online services at any time.
+
+------------------------------------------------------------
+7. NO WARRANTY
+------------------------------------------------------------
+
+THE SOFTWARE IS PROVIDED "AS IS" WITHOUT WARRANTY OF ANY
+KIND.
+
+The Author disclaims all warranties, including but not
+limited to:
+
+- merchantability
+- fitness for a particular purpose
+- reliability
+- compatibility
+- uninterrupted operation
+
+Use of the Software is entirely at the user’s own risk.
+
+------------------------------------------------------------
+8. LIMITATION OF LIABILITY
+------------------------------------------------------------
+
+IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR:
+
+- loss of data
+- hardware damage
+- business interruption
+- production losses
+- indirect damages
+- consequential damages
+- lost profits
+
+arising from the use or inability to use the Software.
+
+------------------------------------------------------------
+9. TERMINATION
+------------------------------------------------------------
+
+This license automatically terminates if the user violates
+any term of this Agreement.
+
+Upon termination, the user must stop using the Software and
+destroy all copies in their possession.
+
+------------------------------------------------------------
+10. THIRD-PARTY COMPONENTS
+------------------------------------------------------------
+
+The Software may contain third-party libraries, frameworks,
+or AI models governed by their own licenses.
+
+Those licenses remain independent from this Agreement.
+
+------------------------------------------------------------
+11. GOVERNING LAW
+------------------------------------------------------------
+
+This Agreement shall be governed by the laws of Italy.
+
+Any disputes arising from this Agreement shall fall under
+the exclusive jurisdiction of the courts of Italy.
+
+------------------------------------------------------------
+12. CONTACT
+------------------------------------------------------------
+
+Author:
+David Cordini
+
+Software:
+DepthStudio
+
+© 2026 David Cordini.
+All Rights Reserved.
